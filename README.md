@@ -4,8 +4,8 @@ Aplicación web interactiva para la pastelería artesanal **Dulce Tentación**, 
 
 ## Enlace de la aplicación publicada
 
-- **Sitio en vivo (Vercel):** `[Pega aquí tu URL pública de Vercel, ej. https://pasteleria-dulce-tentacion.vercel.app]`
-- **Repositorio en GitHub:** `[Pega aquí la URL de tu repositorio en GitHub]`
+- **Sitio en vivo (Vercel):** https://pasteleria-dulce-tentacion10.vercel.app
+- **Repositorio en GitHub:** https://github.com/rim8995-prog/pasteleria-dulce-tentacion1.0
 
 ## Tecnologías utilizadas
 
